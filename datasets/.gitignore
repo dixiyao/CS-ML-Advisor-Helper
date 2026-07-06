@@ -1,0 +1,10 @@
+# Ignore all data files (can be large)
+*
+
+# But include documentation and scripts
+!.gitignore
+!README.md
+!samples/
+!scrape_openadvisor.py
+!download.sh
+!download_instructions.txt
